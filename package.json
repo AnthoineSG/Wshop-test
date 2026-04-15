@@ -9,6 +9,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
+    "tsc": "tsc --noEmit",
     "test": "jest"
   },
   "dependencies": {
