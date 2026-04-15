@@ -1,0 +1,1 @@
+export { frenchStores } from "./store";

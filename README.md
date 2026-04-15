@@ -1,3 +1,51 @@
+# Wshop test technique
+
+# QCM
+
+[ici](./QCM.md)
+
+# Code
+
+[ici](./CODE.md)
+
+# Mini-Projet
+
+init projet expo
+start projet
+3 ecrans
+
+- Liste
+- liste des magasins
+- mock des magasins
+- filtrer par nom
+- scroll infini
+- Detail
+  - nom
+  - horaires
+  - adresse
+  - plan d'acces
+  - ajouter en favoris
+- Favoris
+  - liste des magasins favoris (SecureStore)
+
+- List
+  - detail
+- favoris
+
+Stack
+
+- Expo (create-expo-app)
+
+---
+
+---
+
+---
+
+---
+
+---
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).

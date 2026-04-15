@@ -1,0 +1,1 @@
+export { onPressRemoveFavorite } from "./onPressRemoveFavorite";
